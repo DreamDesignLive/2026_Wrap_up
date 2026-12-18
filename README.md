@@ -597,8 +597,6 @@ Users and organizations should review applicable privacy policies and data-proce
 
 - README.md — Project overview and usage instructions.
 - SKILL.md — Complete standalone AI workflow instructions.
-- skill.zip — Reusable AI Skill package, if included.
-- references/ — Supporting technical documentation, if included.
 
 ━━━━━━━━━━━━━━━━━━━━
 
